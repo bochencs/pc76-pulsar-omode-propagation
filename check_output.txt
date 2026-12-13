@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 52940, "objective": 52940, "improves_record": true, "boundary_ratio_lower_ppm": 1000002, "message": "The entire band reaches 10 launch radii on the fast O branch and satisfies the refraction condition."}
